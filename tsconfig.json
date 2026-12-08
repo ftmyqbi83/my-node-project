@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "ignoreDeprecations": "6.0",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "module": "es6",
+    "target": "es6"
+    // بقیه تنظیمات...
+  }
+}
